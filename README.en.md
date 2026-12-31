@@ -11,7 +11,9 @@
   <img alt="By Toraj Mohseni" src="https://img.shields.io/badge/by-Toraj%20Mohseni-blue">
 </p>
 
-<p align="center"><img alt="Instaban logo" src="assets/logo.png" width="220"></p>
+<p align="center"><img alt="Instaban logo" src="assets/logo.png" width="110"></p>
+
+![Instaban publishing queue](assets/dashboard.jpg)
 
 Instaban is an enterprise Instagram management tool for businesses: prepare and schedule content in advance, answer customer DMs and comments from inside the panel, and see the stats of every post. Unlike shared subscription tools, Instaban is deployed separately and privately for each company; your account and data stay in your own hands.
 
@@ -22,6 +24,7 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design and develop it, a
 - [The problem](#the-problem)
 - [How it works](#how-it-works)
 - [Features](#features)
+- [Gallery](#gallery)
 - [Architecture and technology](#architecture-and-technology)
 - [Status and roadmap](#status-and-roadmap)
 - [FAQ](#faq)
@@ -55,6 +58,26 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design and develop it, a
 | Multiple pages and users with separate access | Each brand and teammate sees only what they should |
 | Persian RTL interface, on phone and web | An Iranian team works with it without long training |
 | Private deployment for your company | Your account and data stay with you, not on a shared subscription server |
+
+## Gallery
+
+> Screenshots use demo data.
+
+![Publishing queue: scheduled posts and reels, day by day](assets/dashboard.jpg)
+
+*Publishing queue: scheduled posts and reels, day by day*
+
+![Scheduling a post: caption and publish time (Tehran time)](assets/main.jpg)
+
+*Scheduling a post: caption and publish time (Tehran time)*
+
+![Page stats: followers, growth, reach, engagement, best time and top post](assets/stats.jpg)
+
+*Page stats: followers, growth, reach, engagement, best time and top post*
+
+![Publishing queue on mobile](assets/mobile.jpg)
+
+*Publishing queue on mobile*
 
 ## Architecture and technology
 
